@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns><field>Project__c.Name</field></columns>
+    <columns><field>Project__c.Status__c</field></columns>
+    <columns><field>Project__c.Priority__c</field></columns>
+    <columns><field>Project__c.Percent_Complete__c</field></columns>
+    <columns><field>Project__c.End_Date__c</field></columns>
+    <columns><field>Project__c.Project_Manager__c.Name</field></columns>
+    <columns><field>Project__c.Budget__c</field></columns>
+    <description>Active projects where end date has passed</description>
+    <filter>
+        <booleanFilter>1 AND 2 AND 3</booleanFilter>
+        <criteriaItems>
+            <column>Project__c.End_Date__c</column>
+            <isUnlocked>true</isUnlocked>
+            <operator>lessThan</operator>
+            <value>TODAY</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Project__c.Status__c</column>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Completed</value>
+        </criteriaItems>
+        <criteriaItems>
+            <column>Project__c.Status__c</column>
+            <isUnlocked>true</isUnlocked>
+            <operator>notEqual</operator>
+            <value>Cancelled</value>
+        </criteriaItems>
+    </filter>
+    <format>Tabular</format>
+    <name>Projects Behind Schedule</name>
+    <reportType>Projects__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>false</showSubTotals>
+    <sortColumn>Project__c.End_Date__c</sortColumn>
+    <sortOrder>Asc</sortOrder>
+</Report>

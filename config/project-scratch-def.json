@@ -2,6 +2,7 @@
   "orgName": "Claude Test Build",
   "edition": "Developer",
   "features": ["EnableSetPasswordInApi"],
+  "hasSampleData": false,
   "settings": {
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true

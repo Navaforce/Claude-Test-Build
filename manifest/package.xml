@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Project__c.Status__c</members>
+        <members>Project__c.Priority__c</members>
+        <members>Project__c.Budget__c</members>
+        <members>Project__c.Actual_Cost__c</members>
+        <members>Project__c.Scope_Change_Count__c</members>
+        <members>Project__c.Behind_Schedule__c</members>
+        <members>Project__c.Over_Budget__c</members>
+        <members>Project__c.Scope_Exceeded__c</members>
+        <members>Project__c.Latitude__c</members>
+        <members>Project__c.Longitude__c</members>
+        <members>Project__c.Percent_Complete__c</members>
+        <members>Project__c.Start_Date__c</members>
+        <members>Project__c.End_Date__c</members>
+        <members>Project__c.Description__c</members>
+        <members>Project__c.Notes__c</members>
+        <members>Project__c.Project_Manager__c</members>
+        <members>Project__c.Sponsor__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Project__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Project__c-Project Layout</members>
+        <name>Layout</name>
+    </types>
+    <types>
+        <members>Project_Record_Page</members>
+        <name>FlexiPage</name>
+    </types>
+    <version>66.0</version>
+</Package>
